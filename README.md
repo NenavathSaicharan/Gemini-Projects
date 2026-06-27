@@ -46,5 +46,5 @@ This repository contains 10 projects developed using Gemini Pro and Gemini Pro V
    
 ## Contact
 
-For any inquiries or support, please contact us at mahendramedapati.r469@gmail.com
+For any inquiries or support, please contact us at nenavathsaicharan99@gmail.com
 
